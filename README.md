@@ -3,7 +3,6 @@
 StarYex is a clean, modern, and responsive startup directory built using **Next.js**.  
 It allows users to browse startups based on filters like **category**, **region**, and **status**, with a focus on readability, fast performance, and intuitive navigation.
 
-This project was built as part of the **RaftLabs Software Developer Intern Assignment**.
 
 ---
 
